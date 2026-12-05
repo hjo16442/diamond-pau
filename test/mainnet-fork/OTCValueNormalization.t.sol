@@ -5,6 +5,7 @@ pragma solidity ^0.8.34;
 // This test demonstrates token-unit accounting only. The mock token's assumed
 // market value is deliberately external to the contract and is NOT an oracle claim.
 import { OTC_TestBase, ERC20 } from "./OTC.t.sol";
+import { Ethereum } from "../../lib/spark-address-registry/src/Ethereum.sol";
 
 contract OTC_ValueNormalization_Research_Tests is OTC_TestBase {
 
